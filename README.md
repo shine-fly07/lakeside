@@ -1,5 +1,5 @@
 # Lakeside
-
+![Lakeside four-season animation](preview.gif)
 Procedural dot-matrix pixel animation in Python.
 
 ## Run
@@ -12,4 +12,4 @@ Procedural dot-matrix pixel animation in Python.
 - [x] Four seasons
 - [x] Falling leaves and snow
 - [x] Haze and bloom
-- [ ] Video export
+- [x] Video export
