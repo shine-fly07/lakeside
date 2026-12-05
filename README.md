@@ -8,7 +8,7 @@ Procedural dot-matrix pixel animation in Python.
 
 ## Roadmap
 - [x] Sky, lake, grass, swing, dot mask
-- [ ] Willow tree
+- [x] Willow tree
 - [ ] Four seasons
 - [ ] Falling leaves and snow
 - [ ] Haze and bloom
